@@ -9,7 +9,7 @@ A Shiny app for analysing open card sort results: summary stats, a card similari
 
 ## Input format
 
-A CSV or Excel file in long format, one row per card placement:
+A CSV or Excel file in the wide layout (one row per participant, one column per card) or the long layout (one row per card placement); the layout, separator and encoding are detected:
 
 | participant | card           | category  |
 |-------------|----------------|-----------|
@@ -21,11 +21,10 @@ See `data/sample_cardsort.csv`.
 ## Structure
 
 ```
-app.R                 UI + server wiring
-R/utils_cardsort.R    pure analysis functions (read, validate, similarity, clustering)
-R/mod_data.R          upload / sample-data module
-R/mod_overview.R      summary value boxes + raw table
-R/mod_similarity.R    heatmap + dendrogram
+app.R                 shell (sticky header, toolbar, CSS tabs) + server wiring
+R/utils_cardsort.R    pure analysis functions (read, validate, co-occurrence, similarity, distance, clustering, MDS)
+R/mod_about.R         About page (intro, how it works, file format, readme)
+R/mod_data.R          Data tab: import (drop zone, options), stats, raw data, sorts by participant
 www/styles.css        custom CSS
 tests/                testthat unit tests (`Rscript tests/testthat.R`)
 ```

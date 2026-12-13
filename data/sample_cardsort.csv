@@ -1,0 +1,51 @@
+participant,card,category
+P1,Course catalogue,Academics
+P1,Learning agreement,Academics
+P1,Tuition fees,Money
+P1,Scholarships,Money
+P1,Housing,Living
+P1,Campus map,Living
+P1,Student clubs,Living
+P1,Visa info,Before arrival
+P1,Application deadlines,Before arrival
+P1,Contact office,Help
+P2,Course catalogue,Study
+P2,Learning agreement,Study
+P2,Application deadlines,Study
+P2,Tuition fees,Costs
+P2,Scholarships,Costs
+P2,Housing,Costs
+P2,Campus map,Campus life
+P2,Student clubs,Campus life
+P2,Visa info,Admin
+P2,Contact office,Admin
+P3,Course catalogue,Courses
+P3,Learning agreement,Paperwork
+P3,Visa info,Paperwork
+P3,Application deadlines,Paperwork
+P3,Tuition fees,Finance
+P3,Scholarships,Finance
+P3,Housing,Life in the city
+P3,Campus map,Life in the city
+P3,Student clubs,Life in the city
+P3,Contact office,Contact
+P4,Course catalogue,Academics
+P4,Learning agreement,Academics
+P4,Application deadlines,Applying
+P4,Visa info,Applying
+P4,Scholarships,Applying
+P4,Tuition fees,Practical
+P4,Housing,Practical
+P4,Campus map,Practical
+P4,Student clubs,Social
+P4,Contact office,Practical
+P5,Course catalogue,Studying
+P5,Learning agreement,Studying
+P5,Application deadlines,Studying
+P5,Tuition fees,Money matters
+P5,Scholarships,Money matters
+P5,Housing,Arrival
+P5,Visa info,Arrival
+P5,Campus map,Arrival
+P5,Student clubs,Social life
+P5,Contact office,Arrival

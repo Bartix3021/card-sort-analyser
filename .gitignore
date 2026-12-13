@@ -6,4 +6,5 @@ rsconnect/
 renv/library/
 *.Rproj
 .vscode/
-data/
+data/*
+!data/sample_cardsort.csv

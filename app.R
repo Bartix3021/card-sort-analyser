@@ -46,7 +46,11 @@ ui <- tagList(
     tags$title("csa · Card Sorting Analysis"),
     tags$link(rel = "stylesheet", href = "styles.css"),
     tags$script(HTML(
-      "document.addEventListener('change', e => { if (e.target.name === 'csa-tab') window.scrollTo(0, 0); });"
+      "document.addEventListener('change', e => {
+        if (e.target.name !== 'csa-tab') return;
+        window.scrollTo(0, 0);
+        $(e.target).trigger('shown');
+      });"
     ))
   ),
   csa_shell(csa_tabs)
